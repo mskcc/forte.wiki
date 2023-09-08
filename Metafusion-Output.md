@@ -48,7 +48,7 @@ Column Description:
             "reann_gene3_on_bndry" = 3' reannoated gene on boundary according to gene_bed file
             "reann_gene3_close_to_bndry = 3' reannoated gene close to boundary according to gene_bed file
             "score" = Fusion score according to reannotation information 
-            "coding_id_distance" = # of coding genes between 5' and 3' genes if genes are on same chromosome. -1 if not on same chromsome
+            "coding_id_distance" = # of coding genes between 5' and 3' genes if genes are on same chromosome, or within 1 chromsome, -1 if not
             "gene_interval_distance" = # bp between breakpoints if genes are on same chromosome. 
             "dnasupp" = Unsure meaning. Always -9
             "FID" = Fusion ID Number
