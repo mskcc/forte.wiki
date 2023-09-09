@@ -1,1 +1,1 @@
-Welcome to the forte wiki!
+Welcome to the FORTE wiki!
