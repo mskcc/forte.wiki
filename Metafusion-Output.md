@@ -60,8 +60,8 @@ Column Description:
             "captured_reads" = -1 NOT SURE MEANING
             "gene5_transcript_id" = selected 5' reann_transcript 
             "gene3_transcript_id" = selected encountered 3' reann_transcript
-            "is_clinical5" = Refseq id matching gene5_transcript_id according to MANE v1.2, NA if gene5_transcript_id is not in MANE 
-            "is_clinical3" = Refseq id matching gene3_transcript_id according to MANE v1.2, NA if gene3_transcript_id is not in MANE 
+            "refseq_transcript_id_5" = Refseq id matching gene5_transcript_id according to MANE v1.2, NA if gene5_transcript_id is not in MANE 
+            "refseq_transcript_id_3" = Refseq id matching gene3_transcript_id according to MANE v1.2, NA if gene3_transcript_id is not in MANE 
             "Metafusion_flag" = flag if there may have been a problem reannotating a fusion
             "cluster" = cluster number assigned by Metafusion
 ```
